@@ -1,0 +1,37 @@
+/* ===========
+about-slider
+=========== */
+.slider {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  overflow: hidden;
+}
+/* ↓ slider実装時に指定する */
+.slider img {
+  border-radius: 10px;
+  margin-left: 2.9417%;
+  flex-shrink: 1;
+}
+.slider-01 {
+  /* width: 25.5882%; */
+  width: 348px;
+  height: 320px;
+}
+.slider-02 {
+  margin-top: 52px;
+  /* width: 17.3529%; */
+  width: 236px;
+  height: 217px;
+}
+.slider-03 {
+  margin-top: 88px;
+  /* width: 22.647%; */
+  width: 308px;
+  height: 283px;
+}
+.slider-04 {
+  /* width: 25.5882%; */
+  width: 348px;
+  height: 320px;
+}
